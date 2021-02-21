@@ -1,1 +1,1 @@
-> Create by Thanyaluk S.
+> Created by Thanyaluk S.
